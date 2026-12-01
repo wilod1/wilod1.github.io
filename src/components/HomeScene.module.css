@@ -1,8 +1,9 @@
-/* Fills its parent. Clouds (HTML) sit behind the SVG, which draws the ground and doghouse. */
+
 .scene {
   position: absolute;
   inset: 0;
   overflow: hidden;
+  pointer-events: none;
 }
 
 .svg {
@@ -13,90 +14,139 @@
   height: 100%;
 }
 
-/* Grass */
+/* Three layers of countryside */
+
 .hillBack {
-  fill: var(--grass-light);
-  stroke: var(--ink);
-  stroke-width: 5;
+  fill: #b5cf98;
+  stroke: #526d49;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.hillMiddle {
+  fill: #8fb574;
+  stroke: #526d49;
+  stroke-width: 2;
   stroke-linejoin: round;
 }
 
 .hillFront {
-  fill: var(--grass);
-  stroke: var(--ink);
-  stroke-width: 5;
+  fill: #639653;
+  stroke: #405e39;
+  stroke-width: 2.5;
   stroke-linejoin: round;
 }
 
-.tuft {
+/* Distant grass texture */
+
+.textureBack {
   fill: none;
-  stroke: var(--grass-dark);
-  stroke-width: 5;
+  stroke: #789b65;
+  stroke-width: 2;
   stroke-linecap: round;
+  opacity: 0.65;
 }
+
+/* Middle meadow texture */
+
+.textureMiddle {
+  fill: none;
+  stroke: #527e47;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  opacity: 0.75;
+}
+
+/* Foreground grass */
+
+.grassTuft {
+  fill: none;
+  stroke: #365e37;
+  stroke-width: 2.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.grassDetails {
+  fill: none;
+  stroke: #365e37;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Jagged grass around doghouse */
+
+.baseGrass {
+  fill: none;
+  stroke: #314f32;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Flowers */
 
 .stem {
   fill: none;
-  stroke: var(--grass-dark);
-  stroke-width: 4;
+  stroke: #416d3c;
+  stroke-width: 2.5;
   stroke-linecap: round;
 }
 
 .petal {
   fill: var(--red);
   stroke: var(--ink);
-  stroke-width: 3;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
 }
 
 .flowerCentre {
-  fill: var(--cloud);
+  fill: #f0cf78;
 }
 
-/* Doghouse */
+/* Doghouse shadow */
+
 .shadow {
-  fill: var(--grass-dark);
-  opacity: 0.45;
+  fill: #315b35;
+  opacity: 0.25;
 }
 
-.wall {
+/* Doghouse body */
+
+.body {
   fill: var(--red);
   stroke: var(--ink);
-  stroke-width: 6;
+  stroke-width: 3.5;
+  stroke-linecap: round;
   stroke-linejoin: round;
 }
 
-.plank {
+/* Interior plank lines */
+
+.bodyDetail {
   fill: none;
   stroke: var(--red-dark);
-  stroke-width: 4;
-  stroke-linecap: round;
-}
-
-.atticWindow {
-  fill: var(--sky);
-  stroke: var(--ink);
-  stroke-width: 5;
-}
-
-.door {
-  fill: var(--ink);
-  stroke: var(--ink);
-  stroke-width: 6;
-  stroke-linejoin: round;
-}
-
-.roofOutline {
-  fill: none;
-  stroke: var(--ink);
-  stroke-width: 34;
+  stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
+  opacity: 0.8;
 }
+
+/* Roof */
 
 .roof {
+  fill: var(--red);
+  stroke: var(--ink);
+  stroke-width: 3.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.roofDetail {
   fill: none;
   stroke: var(--red-dark);
-  stroke-width: 22;
+  stroke-width: 2.5;
   stroke-linecap: round;
   stroke-linejoin: round;
 }

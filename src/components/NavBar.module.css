@@ -10,9 +10,12 @@
 }
 
 .brand {
-  color: var(--cloud);
+  font-family: 'Chelsea Market', cursive;
+  font-weight: 400;
   font-size: 1.35rem;
-  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: var(--cloud);
+  line-height: 1.2;
   text-decoration: none;
 }
 
@@ -23,6 +26,8 @@
   margin: 0;
   padding: 0;
   list-style: none;
+  font-family: 'Chelsea Market', cursive;
+  font-weight: 100;
 }
 
 .link {

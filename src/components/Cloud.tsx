@@ -1,29 +1,43 @@
+
 import type { CSSProperties } from 'react'
 import styles from './Cloud.module.css'
 
-// One cloud shape, drawn twice: a thick dark copy underneath gives the outline,
-// the white copy on top hides the lines where the puffs overlap.
-const puffs = (
-  <>
-    <circle cx="50" cy="62" r="34" />
-    <circle cx="100" cy="42" r="44" />
-    <circle cx="152" cy="56" r="38" />
-    <circle cx="192" cy="70" r="28" />
-    <rect x="30" y="60" width="188" height="42" rx="21" />
-  </>
-)
+export default function Cloud({
+  style,
+}: {
+  style?: CSSProperties
+}) {
+  const outline = `
+    M 27 82
+    C 13 81 8 69 15 57
+    C 20 48 29 44 42 47
+    C 38 32 48 17 66 15
+    C 84 11 98 24 103 40
+    C 110 25 124 17 139 20
+    C 157 22 169 37 167 53
+    C 180 45 198 47 210 59
+    C 223 71 216 91 197 94
+    L 39 94
+    C 30 94 23 90 27 82
+    Z
+  `
 
-// Size and position come from the style prop (see HomeScene.tsx).
-export default function Cloud({ style }: { style?: CSSProperties }) {
   return (
     <svg
       className={styles.cloud}
       style={style}
-      viewBox="-4 -14 240 128"
+      viewBox="0 0 240 110"
       aria-hidden="true"
     >
-      <g className={styles.outline}>{puffs}</g>
-      <g className={styles.fill}>{puffs}</g>
+      <path
+        className={styles.roughOutline}
+        d={outline}
+        transform="translate(1.5 1)"
+      />
+      <path
+        className={styles.shape}
+        d={outline}
+      />
     </svg>
   )
 }

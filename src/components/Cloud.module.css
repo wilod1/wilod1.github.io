@@ -1,16 +1,24 @@
+
 .cloud {
   position: absolute;
   height: auto;
   overflow: visible;
+  pointer-events: none;
 }
 
-.outline {
-  fill: var(--ink);
+.shape {
+  fill: var(--cloud);
   stroke: var(--ink);
-  stroke-width: 14;
+  stroke-width: 2.7;
+  stroke-linecap: round;
   stroke-linejoin: round;
 }
 
-.fill {
-  fill: var(--cloud);
+.roughOutline {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.65;
 }

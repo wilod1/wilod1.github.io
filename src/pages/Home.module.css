@@ -7,7 +7,7 @@
 }
 
 .title {
-  margin: 0;
+  margin-top: 5;
   padding: 1.5rem 1rem 0.5rem;
   text-align: center;
   font-size: clamp(1.6rem, 4vw, 2.6rem);
@@ -17,4 +17,17 @@
   position: relative;
   flex: 1;
   min-height: 360px;
+}
+
+
+.fontChelsea {
+  font-family: 'Chelsea Market', cursive;
+  font-weight: 400;
+  letter-spacing: -0.5px;
+}
+
+.fontWalter {
+  font-family: 'Walter Turncoat', cursive;
+  font-weight: 400;
+  letter-spacing: 0;
 }
