@@ -1,0 +1,28 @@
+.strip {
+  fill: var(--ink);
+}
+
+/* Holes show the card's sky-blue background through the strip. */
+.hole {
+  fill: var(--sky);
+}
+
+.grass {
+  fill: var(--grass);
+}
+
+.sky {
+  fill: var(--sky);
+}
+
+.skyDeep {
+  fill: var(--sky-deep);
+}
+
+.red {
+  fill: var(--red);
+}
+
+.white {
+  fill: var(--cloud);
+}

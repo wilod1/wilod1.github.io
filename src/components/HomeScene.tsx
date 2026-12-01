@@ -74,7 +74,11 @@ function Flower({
   )
 }
 
-export default function HomeScene() {
+export default function HomeScene({
+  showDoghouse = true,
+}: {
+  showDoghouse?: boolean
+}) {
   return (
     <div className={styles.scene}>
       {clouds.map((cloud) => (
@@ -187,6 +191,9 @@ export default function HomeScene() {
             M 1465 526 q 5 -8 12 -7
           " />
         </g>
+
+                {showDoghouse && (
+          <>
 
         {/* Doghouse shadow */}
         <path
@@ -345,6 +352,9 @@ export default function HomeScene() {
             L 981 650
           "
         />
+
+                  </>
+        )}
 
         {/* Foreground grass clusters */}
         <GrassTuft x={65} y={608} scale={0.9} rotate={-8} />

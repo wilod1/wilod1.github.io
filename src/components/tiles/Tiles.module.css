@@ -1,0 +1,200 @@
+
+/* Shared styling for all interest tiles */
+
+/* ---------- The tile box ---------- */
+
+.tile {
+  --photo-opacity: ;
+
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  container-type: inline-size;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: none;
+  transition: opacity 0.15s ease;
+}
+
+.tile:hover,
+.tile:focus-visible {
+  transform: none;
+  box-shadow: none;
+  opacity: 0.85;
+}
+
+.tile:focus-visible {
+  outline: 2px solid var(--sky-deep);
+  outline-offset: 4px;
+}
+
+.tile:hover,
+.tile:focus-visible {
+  transform: none;
+  box-shadow: none;
+  opacity: 0.9;
+}
+
+.tile:focus-visible {
+  outline: 3px solid var(--sky-deep);
+  outline-offset: 4px;
+}
+
+/* ---------- Label ---------- */
+
+.label {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 0 0.5rem;
+  text-align: center;
+  font-family: 'Chelsea Market', cursive;
+  font-size: clamp(1.3rem, 10cqw, 2.6rem);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--ink);
+  text-shadow:
+    0 0 8px rgb(255 255 255 / 0.95),
+    0 0 3px rgb(255 255 255 / 0.95);
+  pointer-events: none;
+}
+
+/* ---------- Pill label (if used) ---------- */
+
+.pill {
+  padding: 0.15em 0.8em;
+  background: rgb(255 255 255 / 0.94);
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  text-shadow: none;
+}
+
+/* ---------- Photo tiles ---------- */
+
+.photo {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: var(--photo-opacity);
+  transition: opacity 0.15s ease;
+}
+
+.tile:hover .photo,
+.tile:focus-visible .photo {
+  opacity: 0.7;
+}
+
+/* ---------- Drawn tiles (kept for compatibility) ---------- */
+
+.art {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.filmBody {
+  fill: var(--ink);
+}
+
+.hole {
+  fill: var(--cloud);
+}
+
+.frameGrass {
+  fill: var(--grass);
+}
+
+.frameMain {
+  fill: var(--sky-pale);
+}
+
+.frameRed {
+  fill: var(--red);
+}
+
+/* Bookshelf */
+
+.back {
+  fill: var(--sky-pale);
+}
+
+.wood {
+  fill: #8a5a33;
+  stroke: var(--ink);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.book {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.band {
+  fill: rgb(255 255 255 / 0.45);
+}
+
+.red {
+  fill: var(--red);
+}
+
+.redDark {
+  fill: var(--red-dark);
+}
+
+.skyDeep {
+  fill: var(--sky-deep);
+}
+
+.sky {
+  fill: var(--sky);
+}
+
+.cloud {
+  fill: var(--cloud);
+}
+
+.grass {
+  fill: var(--grass);
+}
+
+.ink {
+  fill: var(--ink);
+}
+
+/* Piano stave */
+
+.staffLine {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.barThin {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+}
+
+.barThick {
+  stroke: var(--ink);
+  stroke-width: 7;
+}
+
+.brace {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

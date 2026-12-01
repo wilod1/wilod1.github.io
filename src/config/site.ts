@@ -25,7 +25,7 @@ export const interests: SubPageInfo[] = [
   { slug: 'film', title: 'Film' },
   { slug: 'books', title: 'Books' },
   { slug: 'music', title: 'Music' },
-  { slug: 'composition', title: 'Composition' },
+  { slug: 'icedtea', title: 'Iced Tea' },
   { slug: 'golf', title: 'Golf' },
   { slug: 'beagles', title: 'Beagles' },
 ]
@@ -38,7 +38,7 @@ export const projects: SubPageInfo[] = [
 // Any path listed here redirects to /under-construction.
 // When a page is finished, delete its line. Paths are lowercase, no trailing slash.
 export const underConstruction: string[] = [
-  '/interests',
+  
   '/interests/film',
   '/interests/books',
   '/interests/music',
