@@ -38,7 +38,7 @@ export const projects: SubPageInfo[] = [
 // Any path listed here redirects to /under-construction.
 // When a page is finished, delete its line. Paths are lowercase, no trailing slash.
 export const underConstruction: string[] = [
-  
+  '/interests/icedtea',
   '/interests/film',
   '/interests/books',
   '/interests/music',
