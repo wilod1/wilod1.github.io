@@ -1,0 +1,51 @@
+/* Site-wide theme. Change a colour here and it changes everywhere. */
+:root {
+  --sky: #7cc4f2;
+  --sky-deep: #1b73b8; /* white text on this passes contrast checks */
+  --sky-pale: #e6f4fd;
+  --cloud: #ffffff;
+  --red: #d7263d;
+  --red-dark: #b01c30;
+  --grass: #5cb85c; /* reserved for the home scene */
+  --ink: #13293d;
+
+  --font-body: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font-family: var(--font-body);
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--sky-pale);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--sky-deep);
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  line-height: 1.2;
+}
+
+code {
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  background: var(--cloud);
+}
+
+/* Standard content wrapper for ordinary pages. */
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}

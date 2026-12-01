@@ -1,0 +1,48 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--sky-deep);
+  border-bottom: 4px solid var(--red);
+}
+
+.brand {
+  color: var(--cloud);
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link {
+  display: block;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  color: var(--cloud);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.link:hover {
+  background: rgb(255 255 255 / 0.2);
+}
+
+.active {
+  background: var(--cloud);
+  color: var(--sky-deep);
+}
+
+.active:hover {
+  background: var(--cloud);
+}

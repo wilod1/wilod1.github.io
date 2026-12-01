@@ -1,0 +1,89 @@
+/* Tape colours: swap for red/white if the yellow clashes with the theme. */
+.wrapper {
+  --tape-a: #f7c600;
+  --tape-b: #111111;
+
+  position: relative;
+  min-height: 70vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem 0;
+}
+
+.tape {
+  position: absolute;
+  left: -5%;
+  width: 110%;
+  padding: 0.5rem 0;
+  background: repeating-linear-gradient(
+    45deg,
+    var(--tape-a) 0 20px,
+    var(--tape-b) 20px 40px
+  );
+  color: var(--tape-b);
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  white-space: nowrap;
+  overflow: hidden;
+  /* Text sits on a solid chip so it stays readable over the stripes. */
+  text-shadow:
+    0 0 6px var(--tape-a),
+    0 0 6px var(--tape-a),
+    0 0 6px var(--tape-a);
+  box-shadow: 0 3px 8px rgb(0 0 0 / 0.25);
+}
+
+.tapeTop {
+  top: 12%;
+  transform: rotate(-3deg);
+}
+
+.tapeBottom {
+  bottom: 12%;
+  transform: rotate(2deg);
+}
+
+.content {
+  position: relative;
+  margin: auto;
+  padding: 1.5rem 1.25rem;
+  max-width: 34rem;
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.button {
+  padding: 0.6rem 1.2rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--red);
+  color: var(--cloud);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--red-dark);
+}
+
+.link {
+  color: var(--sky-deep);
+  font-weight: 600;
+}
+
+.error {
+  margin-top: 1rem;
+  color: var(--red-dark);
+  font-weight: 600;
+}
