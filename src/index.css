@@ -6,7 +6,9 @@
   --cloud: #ffffff;
   --red: #d7263d;
   --red-dark: #b01c30;
-  --grass: #5cb85c; /* reserved for the home scene */
+  --grass: #5cb85c;
+  --grass-light: #8fd68f;
+  --grass-dark: #3f9b45;
   --ink: #13293d;
 
   --font-body: system-ui, 'Segoe UI', Roboto, sans-serif;
@@ -25,7 +27,19 @@
 
 body {
   margin: 0;
-  min-height: 100vh;
+}
+
+/* The page fills the screen, so the home scene can stretch under the nav bar. */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
 }
 
 a {
@@ -45,6 +59,7 @@ code {
 
 /* Standard content wrapper for ordinary pages. */
 .page {
+  width: 100%;
   max-width: 960px;
   margin: 0 auto;
   padding: 2rem 1rem;

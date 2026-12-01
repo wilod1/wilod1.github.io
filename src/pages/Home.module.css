@@ -1,0 +1,20 @@
+/* The home page fills the space under the nav bar: title on the sky, scene below. */
+.home {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: var(--sky);
+}
+
+.title {
+  margin: 0;
+  padding: 1.5rem 1rem 0.5rem;
+  text-align: center;
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+}
+
+.art {
+  position: relative;
+  flex: 1;
+  min-height: 360px;
+}

@@ -1,0 +1,16 @@
+.cloud {
+  position: absolute;
+  height: auto;
+  overflow: visible;
+}
+
+.outline {
+  fill: var(--ink);
+  stroke: var(--ink);
+  stroke-width: 14;
+  stroke-linejoin: round;
+}
+
+.fill {
+  fill: var(--cloud);
+}
