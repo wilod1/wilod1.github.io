@@ -1,8 +1,9 @@
+
 import { useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import styles from './UnderConstruction.module.css'
 
-const TAPE_TEXT = 'UNDER CONSTRUCTION  •  '.repeat(12)
+const TAPE_TEXT = 'UNDER CONSTRUCTION  •  '.repeat(12)
 
 export default function UnderConstruction() {
   const location = useLocation()
@@ -12,7 +13,6 @@ export default function UnderConstruction() {
   const [playing, setPlaying] = useState(false)
   const [soundError, setSoundError] = useState(false)
 
-  // Browsers block autoplay, so sound only starts from this click.
   async function toggleSound() {
     const audio = audioRef.current
     if (!audio) return
@@ -27,7 +27,8 @@ export default function UnderConstruction() {
       await audio.play()
       setPlaying(true)
       setSoundError(false)
-    } catch {
+    } catch (error) {
+      console.error('Construction audio playback failed:', error)
       setSoundError(true)
     }
   }
@@ -40,6 +41,7 @@ export default function UnderConstruction() {
 
       <div className={styles.content}>
         <h1>Under construction</h1>
+
         <p>
           {from ? (
             <>
@@ -52,9 +54,14 @@ export default function UnderConstruction() {
         </p>
 
         <div className={styles.actions}>
-          <button type="button" className={styles.button} onClick={toggleSound}>
+          <button
+            type="button"
+            className={styles.button}
+            onClick={toggleSound}
+          >
             {playing ? 'Mute construction noise' : 'Enable construction noise'}
           </button>
+
           <Link to="/" className={styles.link}>
             Back to Home
           </Link>
@@ -62,16 +69,23 @@ export default function UnderConstruction() {
 
         {soundError && (
           <p role="alert" className={styles.error}>
-            Couldn&apos;t play the sound file.
+            Couldn&apos;t play the sound file. Check that
+            construction.wav exists in public/audio/.
           </p>
         )}
 
         <audio
           ref={audioRef}
-          src={`${import.meta.env.BASE_URL}audio/construction.mp3`}
+          src={`${import.meta.env.BASE_URL}audio/construction.wav`}
           loop
-          preload="none"
-          onError={() => setSoundError(true)}
+          preload="auto"
+          onEnded={() => setPlaying(false)}
+          onPause={() => setPlaying(false)}
+          onPlay={() => setPlaying(true)}
+          onError={() => {
+            setPlaying(false)
+            setSoundError(true)
+          }}
         />
       </div>
 
