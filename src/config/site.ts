@@ -45,6 +45,5 @@ export const underConstruction: string[] = [
   '/interests/composition',
   '/interests/golf',
   '/interests/beagles',
-  '/contact',
   '/blog',
 ]
