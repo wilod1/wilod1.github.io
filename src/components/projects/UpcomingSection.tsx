@@ -21,7 +21,7 @@ export default function UpcomingSection({
           </span>
           <div>
             <p className={styles.kicker}>{project.kicker}</p>
-            <h2 id={project.id} className={styles.title}>
+            <h2 id={project.id} className={`${styles.title} fontChelsea`}>
               {project.title}
             </h2>
           </div>

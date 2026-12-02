@@ -19,7 +19,7 @@ export default function ProjectSection({
           </span>
           <div>
             <p className={styles.kicker}>{project.kicker}</p>
-            <h2 id={project.id} className={styles.title}>
+            <h2 id={project.id} className={`${styles.title} fontChelsea`}>
               {project.title}
             </h2>
           </div>
@@ -70,7 +70,7 @@ export default function ProjectSection({
               link.href ? (
                 <a
                   key={link.label}
-                  className={index === 0 ? styles.primary : styles.secondary}
+                  className={`${index === 0 ? styles.primary : styles.secondary} fontChelsea`}
                   href={link.href}
                   target="_blank"
                   rel="noreferrer"
@@ -78,7 +78,7 @@ export default function ProjectSection({
                   {link.label}
                 </a>
               ) : (
-                <span key={link.label} className={styles.disabled}>
+                <span key={link.label} className={`${styles.disabled} fontChelsea`}>
                   {link.label} (link to add)
                 </span>
               ),
