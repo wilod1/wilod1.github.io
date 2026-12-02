@@ -27,10 +27,7 @@ export default function App() {
             element={<SubPage section="interests" />}
           />
           <Route path="projects" element={<Projects />} />
-          <Route
-            path="projects/:slug"
-            element={<SubPage section="projects" />}
-          />
+          
           <Route path="contact" element={<Contact />} />
           <Route path="blog" element={<Blog />} />
           <Route path="*" element={<NotFound />} />
